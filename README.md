@@ -188,5 +188,3 @@ Proyek ini berada di bawah lisensi MIT — bebas digunakan, dimodifikasi, dan di
   <i>Maintain · Repair · Update · Audit</i>
 </p>
 ```
-
----
