@@ -1,5 +1,5 @@
 
-<h1 align="center">🦄 AI Unicorn</h1>
+<h1 align="center"> AI Unicorn</h1>
 <h3 align="center">AI Maintainer, Repairer, Updater & Loophole Auditor — Unicorn Lang</h3>
 
 <p align="center">
@@ -184,7 +184,7 @@ Proyek ini berada di bawah lisensi MIT — bebas digunakan, dimodifikasi, dan di
 
 <p align="center">
   <b>🦄 AI Unicorn</b><br/>
-  <i>Created by Rasya · VieCygni 120B · NVIDIA H100</i><br/>
+  <i>Created by Rasya and Viana · VieCygni 120B · Viana Studio</i><br/>
   <i>Maintain · Repair · Update · Audit</i>
 </p>
-```
+
